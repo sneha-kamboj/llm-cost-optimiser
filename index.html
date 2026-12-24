@@ -1,0 +1,58 @@
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LLM Cost Optimizer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>LLM Cost Optimizer</h1>
+    <p>See what you spend on LLM APIs, and where the same work could cost less at the same quality tier.</p>
+
+    <label>Describe your usage in one line (optional)
+      <input type="text" id="smartInput" placeholder="e.g. I use GPT-5.4 mini for support chat, 10M input and 2M output tokens">
+    </label>
+    <button type="button" id="smartBtn">Fill form from this line</button>
+
+    <label>Which LLM do you use now?
+      <select id="currentModel"></select>
+    </label>
+
+    <label>What do you use it for?
+      <select id="useCase">
+        <option value="support">Customer support chat</option>
+        <option value="coding">Coding help</option>
+        <option value="summary">Summarising documents</option>
+        <option value="content">Writing content</option>
+        <option value="other">Something else</option>
+      </select>
+    </label>
+
+    <label>Input tokens per month
+      <input type="number" id="inputTokens" placeholder="e.g. 10000000">
+    </label>
+
+    <label>Output tokens per month
+      <input type="number" id="outputTokens" placeholder="e.g. 2000000">
+    </label>
+
+    <label>What problem are you facing? (optional)
+      <textarea id="problem" placeholder="e.g. Bill is growing every month"></textarea>
+    </label>
+
+    <button id="calculateBtn">Calculate my savings</button>
+    <p id="error"></p>
+    <section id="result"></section>
+
+    <button type="button" id="copyBtn">Copy report</button>
+    <button type="button" id="shareBtn">Copy share link</button>
+    <p id="copyMsg"></p>
+  </main>
+
+  <script src="pricing.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
